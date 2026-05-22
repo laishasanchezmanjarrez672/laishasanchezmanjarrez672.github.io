@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amigos Endémicos</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coiny&family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="../styles.css" rel="stylesheet" type="text/css">
+</head>
+  
+<body>
+  <nav class="navbar navbar-expand-lg navbar-personalizada sticky-top">
+    <div class="container">
+      <a class="navbar-brand logo" href="#">
+        Amigos Endémicos
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto text-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#inicio">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#especies">Especies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#aprende">Aprende</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="hero" id="inicio">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-center text-lg-start animate__animated animate__fadeInLeft">
+          <h1>
+            Amigos Endémicos
+          </h1>
+          <p>
+            Descubre los animales únicos de México y aprende cómo protegerlos.
+          </p>
+          <a href="#especies" class="btn boton-principal">
+            Explorar especies
+          </a>
+        </div>
+        <div class="col-lg-6 text-center animate__animated animate__fadeInRight">
+          <img src="media/amigos-endemicos.png" class="img-fluid imagen-hero" alt="Animales endémicos">
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="que-son">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-center mb-4 mb-lg-0">
+          <img src="media/mexico-mapa.jpg" class="img-fluid imagen-info" alt="Animal ilustrado">
+        </div>
+        <div class="col-lg-6">
+          <h2>
+            ¿Qué son las especies endémicas?
+          </h2>
+          <p>
+            Son animales o plantas que únicamente viven en una región específica del mundo.
+            México cuenta con muchas especies únicas que necesitan ser protegidas para evitar su extinción.
+          </p>
+          <div class="dato-curioso">
+            ¡México es uno de los países con mayor biodiversidad del planeta!
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="especies" id="especies">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>
+          Conoce las especies
+        </h2>
+        <p>
+          Aprende sobre algunos animales endémicos mexicanos.
+        </p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card tarjeta-animal h-100">
+            <img src="media/ajolotecorr.png" class="card-img-top sombra" alt="Ajolote">
+            <div class="card-body text-center">
+              <h3>
+                Ajolote
+              </h3>
+              <p>
+                Vive en Xochimilco y tiene la increíble capacidad de regenerar partes de su cuerpo.
+              </p>
+              <a href="../html/ajolote.html" class="btn boton-secundario">
+                Descubrir
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card tarjeta-animal h-100">
+            <img src="media/vaquitacorr.png" class="card-img-top sombra" alt="Vaquita marina">
+            <div class="card-body text-center">
+              <h3>
+                Vaquita Marina
+              </h3>
+              <p>
+                Es el cetáceo más pequeño del mundo y vive en el Golfo de California.
+              </p>
+              <a href="html/vaquita.html" class="btn boton-secundario">
+                Descubrir
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card tarjeta-animal h-100">
+            <img src="media/teporingocorr.png" class="card-img-top sombra" alt="Teporingo">
+            <div class="card-body text-center">
+              <h3>
+                Teporingo
+              </h3>
+              <p>
+                Un pequeño conejo que vive en las montañas y emite sonidos para alertar peligros.
+              </p>
+              <a href="html/teporingo.html" class="btn boton-secundario">
+                Descubrir
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-6">
+          <div class="card tarjeta-animal h-100">
+            <img src="media/mapache.png" class="card-img-top sombra" alt="Mapache de Cozumel">
+            <div class="card-body text-center">
+              <h3>
+                Mapache de Cozumel
+              </h3>
+              <p>
+                Vive únicamente en Cozumel y es un gran trepador gracias a sus patas especiales.
+              </p>
+              <a href="html/mapache.html" class="btn boton-secundario">
+                Descubrir
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-6">
+          <div class="card tarjeta-animal h-100">
+            <img src="media/lobo.png" class="card-img-top sombra" alt="Lobo mexicano">
+            <div class="card-body text-center">
+              <h3>
+                Lobo Mexicano
+              </h3>
+              <p>
+                Uno de los lobos más pequeños de América del Norte y símbolo de conservación.
+              </p>
+              <a href="html/lobo.html" class="btn boton-secundario">
+                Descubrir
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="aprende" id="aprende">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>
+          Aprende jugando
+        </h2>
+        <p>
+          Encuentra las parejas de animales endémicos mexicanos.
+        </p>
+      </div>
+      <div class="memorama">
+        <div class="carta" data-animal="ajolote">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/Fenotipos_Ajolote_.jpg" alt="Ajolote">
+          </div>
+        </div>
+        <div class="carta" data-animal="ajolote">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/Fenotipos_Ajolote_.jpg" alt="Ajolote">
+          </div>
+        </div>
+        <div class="carta" data-animal="vaquita">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/vaquita-marina.webp" alt="Vaquita marina">
+          </div>
+        </div>
+        <div class="carta" data-animal="vaquita">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/vaquita-marina.webp" alt="Vaquita marina">
+          </div>
+        </div>
+        <div class="carta" data-animal="teporingo">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/teporingo.jpg" alt="Teporingo">
+          </div>
+        </div>
+        <div class="carta" data-animal="teporingo">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/teporingo.jpg" alt="Teporingo">
+          </div>
+        </div>
+        <div class="carta" data-animal="mapache">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/mapache_cozumel-1.jpg" alt="Mapache de Cozumel">
+          </div>
+        </div>
+        <div class="carta" data-animal="mapache">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/mapache_cozumel-1.jpg" alt="Mapache de Cozumel">
+          </div>
+        </div>
+        <div class="carta" data-animal="lobo">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/lobomexicano.jpg" alt="Lobo mexicano">
+          </div>
+        </div>
+        <div class="carta" data-animal="lobo">
+          <div class="cara frente">?</div>
+          <div class="cara reverso">
+            <img src="media/lobomexicano.jpg" alt="Lobo mexicano">
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <p id="mensaje-memorama">
+          Da clic en las tarjetas para encontrar las parejas.
+        </p>
+        <button class="btn boton-principal" onclick="reiniciarMemorama()">
+          Reiniciar juego
+        </button>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container text-center">
+      <h3>
+        Amigos Endémicos
+      </h3>
+      <p>
+        Cuidar a los animales es cuidar el futuro del planeta.
+      </p>
+      <p class="copy">
+        © 2026 Proyecto educativo infantil
+      </p>
+      <p class="copy">
+        Rodriguez Muñoz Airam Jael
+      </p>
+      <p class="copy">
+        Sanchez Manjarrez Laisha Monserrat
+      </p>
+      <p class="copy">
+        Sandoval Morales Paola Karolina
+      </p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    let cartas = document.querySelectorAll(".carta");
+    let primeraCarta = null;
+    let segundaCarta = null;
+    let bloquear = false;
+    let parejasEncontradas = 0;
+    cartas.forEach(function(carta){
+      carta.addEventListener("click", function(){
+        if(bloquear === true){
+          return;
+        }
+        if(carta === primeraCarta){
+          return;
+        }
+        carta.classList.add("volteada");
+        if(primeraCarta === null){
+          primeraCarta = carta;
+        }else{
+          segundaCarta = carta;
+          revisarPareja();
+        }
+      });
+    });
+    function revisarPareja(){
+      let animal1 = primeraCarta.getAttribute("data-animal");
+      let animal2 = segundaCarta.getAttribute("data-animal");
+      if(animal1 === animal2){
+        primeraCarta.classList.add("encontrada");
+        segundaCarta.classList.add("encontrada");
+        parejasEncontradas++;
+        document.getElementById("mensaje-memorama").textContent = "¡Muy bien! Encontraste una pareja.";
+        primeraCarta = null;
+        segundaCarta = null;
+        if(parejasEncontradas === 5){
+          document.getElementById("mensaje-memorama").textContent = "¡Ganaste! Encontraste todos los animales.";
+        }
+      }else{
+        bloquear = true;
+        document.getElementById("mensaje-memorama").textContent = "Intenta de nuevo.";
+        setTimeout(function(){
+          primeraCarta.classList.remove("volteada");
+          segundaCarta.classList.remove("volteada");
+          primeraCarta = null;
+          segundaCarta = null;
+          bloquear = false;
+        }, 1000);
+      }
+    }
+    function reiniciarMemorama(){
+      cartas.forEach(function(carta){
+        carta.classList.remove("volteada");
+        carta.classList.remove("encontrada");
+      });
+      primeraCarta = null;
+      segundaCarta = null;
+      bloquear = false;
+      parejasEncontradas = 0;
+      document.getElementById("mensaje-memorama").textContent = "Da clic en las tarjetas para encontrar las parejas.";
+    }
+  </script>
+</body>
+</html>
+
+
+

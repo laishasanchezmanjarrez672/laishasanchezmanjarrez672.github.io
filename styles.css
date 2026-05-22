@@ -1,0 +1,999 @@
+@charset "utf-8";
+                                               /*Página principal*/
+body{
+    margin:0;
+    padding:0;
+    font-family:'Comfortaa', sans-serif;
+    background-color:#FFFBE3;
+    color:#000F3B;
+}
+h1,h2,h3{
+    font-family:'Coiny', cursive;
+}
+section{
+    padding:80px 0;
+}
+
+
+.navbar-personalizada{
+    background-color:#00B7FF;
+    padding:15px 0;
+}
+.logo{
+    font-family:'Coiny', cursive;
+    color:#FFFBE3;
+    font-size:32px;
+}
+.logo:hover{
+    color:#FFFBE3;
+}
+.nav-link{
+    color:#FFFBE3;
+    font-weight:bold;
+    margin-left:20px;
+    transition:0.3s;
+}
+.nav-link:hover{
+    color:#99FF00;
+}
+
+
+.hero{
+    background:linear-gradient(135deg, #00B7FF, #99FF00);
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+}
+.hero h1{
+    font-size:75px;
+    color:#FFFBE3;
+    margin-bottom:20px;
+}
+.hero p{
+    font-size:22px;
+    line-height:1.6;
+    margin-bottom:30px;
+    color:#000F3B;
+}
+.imagen-hero{
+    max-width:90%;
+    animation:flotar 3s ease-in-out infinite;
+    filter:drop-shadow(0px 30px 22px rgba(0,0,0,0.35));
+}
+
+@keyframes flotar{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+
+.boton-principal{
+    background-color:#FF8400;
+    color:white;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:0.3s;
+}
+.boton-principal:hover{
+    background-color:#000F3B;
+    color:white;
+    transform:scale(1.05);
+}
+.boton-secundario{
+    background-color:#99FF00;
+    color:#000F3B;
+    border-radius:50px;
+    padding:12px 25px;
+    font-weight:bold;
+}
+.boton-secundario:hover{
+    background-color:#00B7FF;
+    color:white;
+}
+
+
+.que-son{
+    background-color:white;
+}
+.que-son h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+.que-son p{
+    line-height:1.8;
+    font-size:18px;
+}
+.imagen-info{
+    max-width:80%;
+    border-radius:35px;
+    border:8px solid #99FF00;
+    padding:8px;
+    background-color:#FFFBE3;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.20);
+}
+.dato-curioso{
+    background-color:#FF8400;
+    color:white;
+    padding:20px;
+    border-radius:25px;
+    margin-top:25px;
+    font-weight:bold;
+}
+
+
+.especies{
+    background-color:#FFFBE3;
+}
+.especies h2{
+    font-size:55px;
+}
+.tarjeta-animal{
+    border:none;
+    border-radius:30px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.15);
+}
+.tarjeta-animal:hover{
+    transform:translateY(-10px);
+}
+.tarjeta-animal img{
+    height:300px;
+    object-fit:contain;
+    margin-top: 20px;
+}
+.tarjeta-animal .card-body{
+    padding:30px;
+}
+.tarjeta-animal h3{
+    color:#00B7FF;
+    margin-bottom:15px;
+}
+
+
+
+.aprende{
+    background-color:#00B7FF;
+    color:white;
+}
+.aprende h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+.aprende p{
+    font-size:20px;
+}
+.aprende ul{
+    margin-top:25px;
+}
+.aprende li{
+    margin-bottom:15px;
+    font-size:18px;
+}
+.imagen-juego{
+    max-width:80%;
+}
+
+
+.footer{
+    background-color:#000F3B;
+    color:white;
+    padding:50px 0;
+}
+.footer h3{
+    color:#99FF00;
+    margin-bottom:15px;
+}
+.copy{
+    margin-top:20px;
+    opacity:0.7;
+}
+
+
+@media(max-width:991px){
+    .hero{
+        text-align:center;
+        padding:90px 0;
+    }
+    .hero h1{
+        font-size:55px;
+    }
+    .hero p{
+        font-size:18px;
+    }
+    .que-son h2,
+    .especies h2,
+    .aprende h2{
+        font-size:40px;
+    }
+    .imagen-hero{
+        margin-top:40px;
+    }
+    .imagen-ajolote-hero{
+        max-width:55%;
+        margin-top:25px;
+        padding: 25%;
+        position: relative;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+        .hero-ajolote .boton-principal{
+        position:relative;
+        z-index:10;
+        margin-bottom:20px;
+    }
+
+}
+
+
+.memorama{
+    display:grid;
+    grid-template-columns:repeat(5, 1fr);
+    gap:20px;
+    max-width:1000px;
+    margin:auto;
+}
+.carta{
+    height:180px;
+    position:relative;
+    transform-style:preserve-3d;
+    transition:transform 0.6s;
+    cursor:pointer;
+}
+.carta.volteada{
+    transform:rotateY(180deg);
+}
+.carta.encontrada{
+    pointer-events:none;
+}
+.cara{
+    width:100%;
+    height:100%;
+    position:absolute;
+    border-radius:25px;
+    backface-visibility:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.2);
+}
+.frente{
+    background-color:#FF8400;
+    color:white;
+    font-family:'Coiny', cursive;
+    font-size:70px;
+}
+.reverso{
+    background-color:#FFFBE3;
+    transform:rotateY(180deg);
+    padding:15px;
+}
+.reverso img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:20px;
+}
+#mensaje-memorama{
+    font-weight:bold;
+    font-size:18px;
+    color:white;
+}
+
+
+@media(max-width:991px){
+    .memorama{
+        grid-template-columns:repeat(3, 1fr);
+    }
+    .carta{
+        height:150px;
+    }
+}
+@media(max-width:576px){
+    .memorama{
+        grid-template-columns:repeat(2, 1fr);
+    }
+    .carta{
+        height:140px;
+    }
+}
+
+                                            /*PAGINA AJOLOTE*/
+.hero{
+    position:relative;
+    overflow:visible;
+}
+.contenedor-ajolote-home{
+    position:relative;
+}
+.ajolote-home{
+    position:absolute;
+    width:620px;
+    right:0;
+    top:-144px;
+    z-index:5;
+    animation:flotar 3s ease-in-out infinite;
+}
+.sombra{
+     filter:drop-shadow(0px 30px 22px rgba(0,0,0,0.35));
+}
+.hero-ajolote{
+    background:linear-gradient(135deg, #7F5AF0, #00B7FF);
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+}
+.hero-ajolote h1{
+    font-size:80px;
+    color:#FFFBE3;
+    margin-bottom:20px;
+}
+.hero-ajolote p{
+    font-size:22px;
+    line-height:1.8;
+    color:white;
+}
+.imagen-ajolote-hero{
+    max-width:85%;
+    animation:flotar 3s ease-in-out infinite;
+    margin-top: 40px;
+}
+.info-ajolote{
+    background-color:white;
+}
+.info-ajolote h2,.habitat-ajolote h2, .peligro-ajolote h2, .quiz-ajolote h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+.habitat-ajolote{
+    background-color:#DFF7FF;
+}
+.tarjeta-dato{
+    background-color:#99FF00;
+    padding:30px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+    color: #000F3B
+}
+.tarjeta-dato:hover{
+    transform:translateY(-8px);
+}
+.tarjeta-dato h3{
+    margin-bottom:15px;
+}
+.peligro-ajolote{
+    background-color:#FFFBE3;
+}
+.imagen-ajolote{
+    border:8px solid #99FF00;
+    border-radius:35px;
+    padding:8px;
+    background-color:#FFFBE3;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.20);
+}
+
+
+.modal-ajolote{
+    border-radius:30px;
+    overflow:hidden;
+    border:6px solid #99FF00;
+}
+.modal-ajolote .modal-header{
+    background-color:#00B7FF;
+    color:#FFFBE3;
+    border-bottom:none;
+}
+.modal-ajolote .modal-title{
+    font-family:'Coiny', cursive;
+    font-size:28px;
+}
+.modal-ajolote .modal-body{
+    background-color:#FFFBE3;
+    padding:25px;
+}
+.video-ajolote{
+    position:relative;
+    width:100%;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+    border-radius:20px;
+}
+.video-ajolote iframe{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+}
+
+.conservacion-ajolote{
+    background-color:#00B7FF;
+    padding:90px 0;
+    color:white;
+}
+.conservacion-ajolote h2{
+    font-size:55px;
+    color:#FFFBE3;
+    margin-bottom:20px;
+}
+.intro-conservacion{
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+    line-height:1.7;
+}
+.conservacion-card{
+    background-color:#FFFBE3;
+    color:#000F3B;
+    padding:35px;
+    border-radius:30px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.18);
+    transition:0.3s;
+}
+.conservacion-card:hover{
+    transform:translateY(-8px);
+}
+.conservacion-card h3{
+    color:#FF8400;
+    margin-bottom:15px;
+}
+.conservacion-card p{
+    font-size:17px;
+    line-height:1.7;
+}
+
+
+.quiz-ajolote{
+    background-color:#FF8400;
+    padding:90px 0;
+    color:white;
+}
+.quiz-ajolote h2{
+    font-size:60px;
+    color:#FFFBE3;
+}
+.quiz-ajolote p{
+    font-size:20px;
+}
+.caja-quiz{
+    background-color:#FFFBE3;
+    color:#000F3B;
+    max-width:750px;
+    margin:auto;
+    padding:45px;
+    border-radius:35px;
+    text-align:center;
+    box-shadow:0px 12px 30px rgba(0,0,0,0.25);
+    border:6px solid #99FF00;
+}
+.numero-pregunta{
+    display:inline-block;
+    background-color:#FF8400;
+    color:white;
+    padding:10px 25px;
+    border-radius:50px;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+.caja-quiz h3{
+    font-size:35px;
+    margin-bottom:30px;
+    color:#000F3B;
+}
+.opciones-quiz{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+.opcion-quiz{
+    background-color:white;
+    color:#000F3B;
+    border:4px solid #00B7FF;
+    border-radius:25px;
+    padding:18px 25px;
+    font-family:'Comfortaa', sans-serif;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+.opcion-quiz:hover{
+    background-color:#99FF00;
+    border-color:#99FF00;
+    transform:scale(1.03);
+}
+.opcion-quiz.correcta:hover{
+    background-color:#99FF00;
+    border-color:#99FF00;
+}
+.nota-quiz{
+    margin-top:25px;
+    color:#000F3B;
+    font-size:16px;
+    font-weight:bold;
+}
+.resultado-quiz{
+    margin-top:25px;
+    padding:15px;
+    border-radius:20px;
+    font-weight:bold;
+    font-size:20px;
+    display:none;
+}
+.resultado-quiz.correcto{
+    display:block;
+    background-color:#99FF00;
+    color:#000F3B;
+}
+.resultado-quiz.incorrecto{
+    display:block;
+    background-color:#FF8400;
+    color:white;
+}
+
+                                                      /* Vaquita y teporingo*/
+
+.animal-hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    padding:80px 0;
+}
+.hero-vaquita{
+    background:linear-gradient(135deg, #FFFBE3, #fffdf1, #00B7FF);
+}
+.hero-teporingo{
+    background:linear-gradient(135deg, #99FF00, #FF8400, #FFFBE3);
+}
+.animal-hero h1{
+    font-size:75px;
+    color:#00B7FF;
+    margin-bottom:20px;
+}
+.animal-hero p{
+    font-size:21px;
+    line-height:1.8;
+    color:#000F3B;
+}
+.etiqueta-animal{
+    display:inline-block;
+    background-color:#000F3B;
+    color:#FFFBE3;
+    padding:10px 22px;
+    border-radius:50px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+.imagen-animal-hero{
+    max-width:85%;
+    animation:flotar 3s ease-in-out infinite;
+}
+.bloque-animal{
+    padding:90px 0;
+}
+.bloque-azul{
+    background-color:#E4FAFF;
+}
+.bloque-verde{
+    background-color:#F1FFD9;
+}
+.bloque-animal h2,
+.fichas-rapidas h2,
+.seccion-peligro h2,
+.ayuda-animal h2{
+    font-size:50px;
+    color:#000F3B;
+}
+.dato-burbuja audio{
+    width:100%;
+    margin-top:15px;
+}
+.bloque-animal p,
+.fichas-rapidas p,
+.seccion-peligro p,
+.ayuda-animal p{
+    font-size:18px;
+    line-height:1.8;
+}
+.imagen-redonda,
+.imagen-seccion,
+.imagen-centro{
+    border-radius:35px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.18);
+}
+.imagen-centro{
+    max-width:85%;
+}
+.dato-burbuja{
+    background-color:#FF8400;
+    color:white;
+    padding:22px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-top:25px;
+}
+.fichas-rapidas{
+    background-color:#FFFBE3;
+    padding:90px 0;
+}
+.ficha-card{
+    background-color:white;
+    padding:30px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+.ficha-card:hover{
+    transform:translateY(-8px) rotate(-1deg);
+}
+.ficha-card h3{
+    color:#00B7FF;
+    margin-bottom:15px;
+}
+.seccion-peligro{
+    padding:90px 0;
+}
+.peligro-vaquita{
+    background-color:#DFF7FF;
+}
+.peligro-teporingo{
+    background-color:#FFF1D6;
+}
+.ayuda-animal{
+    background-color:#00B7FF;
+    color:white;
+    padding:90px 0;
+}
+.ayuda-animal h2,
+.ayuda-animal p{
+    color:white;
+}
+.ayuda-card p{
+    color:#000F3B;
+}
+.text-ayuda-card{
+    color: #000F3B;
+}
+.ayuda-card{
+    color: #99FF00;
+    background-color:#FFFBE3;
+    padding:30px;
+    border-radius:30px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+.ayuda-card:hover{
+    transform:scale(1.05);
+}
+.mini-dato{
+    background-color:white;
+    padding:35px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+}
+.mini-dato h3,
+.ayuda-card h3{
+    color:#FF8400;
+}
+@media(max-width:991px){
+
+    .animal-hero{
+        text-align:center;
+        padding:110px 0;
+    }
+
+    .animal-hero h1{
+        font-size:55px;
+    }
+
+    .animal-hero p{
+        font-size:18px;
+    }
+
+    .bloque-animal h2,
+    .fichas-rapidas h2,
+    .seccion-peligro h2,
+    .ayuda-animal h2{
+        font-size:40px;
+    }
+
+    .imagen-animal-hero{
+        margin-top:40px;
+    }
+}
+.boton-video-teporingo{
+    background-color:#FF8400;
+    color:white;
+    border:none;
+    border-radius:50px;
+    padding:12px 25px;
+    font-weight:bold;
+    margin-top:15px;
+}
+.boton-video-teporingo:hover{
+    background-color:#000F3B;
+    color:white;
+}
+.modal-teporingo{
+    border-radius:30px;
+    overflow:hidden;
+    border:6px solid #99FF00;
+}
+.modal-teporingo .modal-header{
+    background-color:#00B7FF;
+    color:#FFFBE3;
+    border-bottom:none;
+}
+.modal-teporingo .modal-title{
+    font-family:'Coiny', cursive;
+    font-size:28px;
+}
+.modal-teporingo .modal-body{
+    background-color:#FFFBE3;
+    padding:25px;
+}
+.video-teporingo{
+    position:relative;
+    width:100%;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+    border-radius:20px;
+}
+.video-teporingo iframe{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+}
+
+
+                                                        /* MAPACHE y LOBO */
+
+
+.animal-hero-bosque{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    padding:80px 0;
+}
+
+.hero-mapache{
+    background:linear-gradient(135deg, #FF8400, #99FF00, #FFFBE3);
+}
+
+.hero-lobo{
+    background:linear-gradient(135deg, #000F3B, #00B7FF, #99FF00);
+}
+
+.animal-hero-bosque h1{
+    font-size:75px;
+    color:#FFFBE3;
+    margin-bottom:20px;
+}
+
+.animal-hero-bosque p{
+    font-size:21px;
+    line-height:1.8;
+    color:#000F3B;
+}
+
+.hero-lobo p{
+    color:white;
+}
+
+.etiqueta-bosque{
+    display:inline-block;
+    background-color:#FFFBE3;
+    color:#000F3B;
+    padding:10px 22px;
+    border-radius:50px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.imagen-animal-hero{
+    max-width:85%;
+    animation:flotar 3s ease-in-out infinite;
+}
+
+.isla-mapache,
+.manada-lobo{
+    background-color:white;
+    padding:90px 0;
+}
+
+.isla-mapache h2,
+.manada-lobo h2,
+.datos-bosque h2,
+.amenaza-bosque h2,
+.proteccion-bosque h2{
+    font-size:50px;
+    color:#000F3B;
+}
+
+.isla-mapache p,
+.manada-lobo p,
+.datos-bosque p,
+.amenaza-bosque p,
+.proteccion-bosque p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.imagen-seccion,
+.imagen-redonda,
+.imagen-centro{
+    border-radius:35px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.18);
+}
+
+.imagen-centro{
+    max-width:85%;
+}
+
+.dato-selva{
+    background-color:#99FF00;
+    color:#000F3B;
+    padding:22px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-top:25px;
+}
+
+.datos-bosque{
+    background-color:#FFFBE3;
+    padding:90px 0;
+}
+
+.bosque-card,
+.accion-card{
+    background-color:white;
+    padding:30px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.bosque-card:hover,
+.accion-card:hover{
+    transform:translateY(-8px);
+}
+
+.bosque-card h3,
+.accion-card h3{
+    color:#FF8400;
+    margin-bottom:15px;
+}
+
+.amenaza-bosque{
+    background-color:#EAFDD3;
+    padding:90px 0;
+}
+
+.amenaza-lobo{
+    background-color:#DFF7FF;
+}
+
+.proteccion-bosque{
+    background-color:#FF8400;
+    color:white;
+    padding:90px 0;
+}
+
+.proteccion-bosque h2,
+.proteccion-bosque p{
+    color:white;
+}
+
+.proteccion-bosque .bosque-card,
+.proteccion-bosque .accion-card{
+    color:#000F3B;
+}
+.card-mapache{
+    margin-right: 5%;
+    border-radius: 25px;
+    background-color:#000F3B;
+    color: #FFFBE3;
+}
+.img-mapache{
+    border-radius: 20px;
+    padding: 12px;
+}
+.card-audio-lobo audio{
+    width:100%;
+    margin-top:15px;
+}
+.boton-video-mapache{
+    background-color:#FF8400;
+    color:white;
+    border:none;
+    border-radius:50px;
+    padding:12px 25px;
+    font-weight:bold;
+    margin-top:15px;
+}
+.boton-video-mapache:hover{
+    background-color:#000F3B;
+    color:white;
+}
+.modal-mapache{
+    border-radius:30px;
+    overflow:hidden;
+    border:6px solid #99FF00;
+}
+.modal-mapache .modal-header{
+    background-color:#00B7FF;
+    color:#FFFBE3;
+    border-bottom:none;
+}
+.modal-mapache .modal-title{
+    font-family:'Coiny', cursive;
+    font-size:28px;
+}
+.modal-mapache .modal-body{
+    background-color:#FFFBE3;
+    padding:25px;
+}
+.video-mapache{
+    position:relative;
+    width:100%;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+    border-radius:20px;
+}
+.video-mapache iframe{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+}
+@media(max-width:991px){
+
+    .animal-hero-bosque{
+        text-align:center;
+        padding:110px 0;
+    }
+
+    .animal-hero-bosque h1{
+        font-size:55px;
+    }
+
+    .animal-hero-bosque p{
+        font-size:18px;
+    }
+
+    .isla-mapache h2,
+    .manada-lobo h2,
+    .datos-bosque h2,
+    .amenaza-bosque h2,
+    .proteccion-bosque h2{
+        font-size:40px;
+    }
+
+    .imagen-animal-hero{
+        margin-top:40px;
+    }
+}
